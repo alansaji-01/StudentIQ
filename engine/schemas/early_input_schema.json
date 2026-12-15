@@ -1,0 +1,79 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "title": "StudentIQ Early Input",
+    "type": "object",
+    "properties": {
+        "studytime": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 4,
+            "description": "Weekly study time category"
+        },
+        "traveltime": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 4,
+            "description": "Home-to-school travel time category"
+        },
+        "failures": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 3,
+            "description": "Previous class failure category"
+        },
+        "schoolsup": {
+            "type": "string",
+            "enum": [
+                "yes",
+                "no"
+            ]
+        },
+        "famsup": {
+            "type": "string",
+            "enum": [
+                "yes",
+                "no"
+            ]
+        },
+        "paid": {
+            "type": "string",
+            "enum": [
+                "yes",
+                "no"
+            ]
+        },
+        "activities": {
+            "type": "string",
+            "enum": [
+                "yes",
+                "no"
+            ]
+        },
+        "higher": {
+            "type": "string",
+            "enum": [
+                "yes",
+                "no"
+            ]
+        },
+        "internet": {
+            "type": "string",
+            "enum": [
+                "yes",
+                "no"
+            ]
+        }
+    },
+    "required": [
+        "studytime",
+        "traveltime",
+        "failures",
+        "schoolsup",
+        "famsup",
+        "paid",
+        "activities",
+        "higher",
+        "internet"
+    ],
+    "additionalProperties": false
+}

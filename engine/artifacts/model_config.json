@@ -1,0 +1,87 @@
+{
+    "project": "StudentIQ",
+    "package_version": "1.0.0",
+    "model_version": "v1",
+    "prediction_min": 0,
+    "prediction_max": 20,
+    "pass_threshold": 10,
+    "python_version": "3.13.18",
+    "sklearn_version": "1.6.1",
+    "models": {
+        "early": {
+            "algorithm": "Ridge Regression",
+            "configuration": "Early Baseline",
+            "artifact": "artifacts/early_model.joblib",
+            "raw_features": [
+                "studytime",
+                "traveltime",
+                "failures",
+                "schoolsup",
+                "famsup",
+                "paid",
+                "activities",
+                "higher",
+                "internet"
+            ],
+            "pipeline_features": [
+                "studytime",
+                "traveltime",
+                "failures",
+                "schoolsup",
+                "famsup",
+                "paid",
+                "activities",
+                "higher",
+                "internet"
+            ],
+            "requires_feature_engineering": false,
+            "parameters": {
+                "model__fit_intercept": true,
+                "model__alpha": 17.78279410038923
+            }
+        },
+        "later": {
+            "algorithm": "Lasso Regression",
+            "configuration": "Later Engineered",
+            "artifact": "artifacts/later_model.joblib",
+            "raw_features": [
+                "studytime",
+                "traveltime",
+                "failures",
+                "schoolsup",
+                "famsup",
+                "paid",
+                "activities",
+                "higher",
+                "internet",
+                "G1",
+                "G2"
+            ],
+            "pipeline_features": [
+                "studytime",
+                "traveltime",
+                "failures",
+                "schoolsup",
+                "famsup",
+                "paid",
+                "activities",
+                "higher",
+                "internet",
+                "G1",
+                "G2",
+                "study_travel_balance",
+                "support_count",
+                "has_previous_failure",
+                "previous_grade_average",
+                "grade_improvement",
+                "grade_consistency"
+            ],
+            "requires_feature_engineering": true,
+            "parameters": {
+                "model__max_iter": 20000,
+                "model__fit_intercept": true,
+                "model__alpha": 0.21544346900318845
+            }
+        }
+    }
+}

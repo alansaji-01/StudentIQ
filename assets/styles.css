@@ -1,0 +1,87 @@
+
+.block-container {
+    max-width: 1250px;
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+}
+
+.stApp {
+    background-color: #0B1120;
+}
+
+h1, h2, h3 {
+    letter-spacing: -0.025em;
+}
+
+[data-testid="stMetric"] {
+    background: #111827;
+    border: 1px solid #253247;
+    border-radius: 14px;
+    padding: 18px;
+}
+
+[data-testid="stSidebar"] {
+    border-right: 1px solid #253247;
+}
+
+.stButton button,
+.stDownloadButton button,
+.stFormSubmitButton button {
+    min-height: 44px;
+    border-radius: 9px;
+    font-weight: 600;
+}
+
+.studentiq-hero {
+    background: linear-gradient(
+        135deg,
+        #172554,
+        #111827
+    );
+    border: 1px solid #334155;
+    border-radius: 20px;
+    padding: 32px;
+    margin-bottom: 24px;
+}
+
+.studentiq-hero h1 {
+    font-size: clamp(28px, 5vw, 46px);
+    margin: 0;
+    color: #F8FAFC;
+}
+
+.studentiq-hero p {
+    color: #CBD5E1;
+    line-height: 1.7;
+}
+
+.studentiq-card {
+    background: #111827;
+    border: 1px solid #253247;
+    border-radius: 14px;
+    padding: 20px;
+    margin-bottom: 14px;
+}
+
+.studentiq-footer {
+    color: #94A3B8;
+    text-align: center;
+    font-size: 13px;
+    padding: 24px 0;
+}
+
+@media (max-width: 768px) {
+
+    .block-container {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+
+    .studentiq-hero {
+        padding: 20px;
+    }
+
+    [data-testid="stMetric"] {
+        padding: 12px;
+    }
+}

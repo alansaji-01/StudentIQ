@@ -1,0 +1,27 @@
+{
+    "algorithm": "SHA-256",
+    "package_version": "1.0.0",
+    "model_version": "v1",
+    "files": {
+        "artifacts/early_model.joblib": "394b9779fb498452f8cd893cbbc53f390c76415af801b999a470a3491af47a40",
+        "artifacts/later_model.joblib": "e735a6d26e828f8cd660e1d8e559ddc960e56de137b8ca5e9ff052e46b3f443d",
+        "artifacts/model_config.json": "41f331823c0e8467e9c0ddfe131b0941635f9c2d564b9f0f08f5213048f2893e",
+        "schemas/early_input_schema.json": "468d8cec3a990d0dfdc6d8c9878b324958c574109c7bb0dc2f85d43cbc15212e",
+        "schemas/later_input_schema.json": "c3bce305d7f175753cb2c0107df805625851a5174ec05612d3fbacb7a6ddf022",
+        "studentiq/__init__.py": "27e8febb48ada44153ea2add9969a2c50a9831a74d9755fdd53c549a888b1cc2",
+        "studentiq/feature_engineering.py": "0c19517a2e950a913c9c86083d917ef1c0b0f1967df883bf12222e97462061f5",
+        "studentiq/validation.py": "fba7d4d5b7941109ecd31efa193302a78e80740279eb8e30cde03e433cfdbb8b",
+        "studentiq/integrity.py": "453befa733047351a991ba1b7224c9ba631e0ca303f73911c28164e17dc37d11",
+        "studentiq/prediction.py": "a609c1bc9d63544556054e1f527ac637a0cf9bac5bd6b7845f83b31c19daa9d4",
+        "tests/test_prediction.py": "565243752587e71908e94ebe9530c027014877a0d108cc17a0113a0c9643d897",
+        "docs/early_model_card.md": "49786f0d7d5916e40a55b7fa9a582a7c39d16739962c6dbfd42a912cb15524a8",
+        "docs/later_model_card.md": "389ffcda94f30a72250aa2f8dc6405683c62b4f2d2f623248bcefd2ed794d574",
+        "docs/packaging_verification.json": "afc6b4cefff3071dbcd26e8abe204c0a2156a267d520acb6acc7dc4f12b7bf54",
+        "requirements.txt": "a13572ebe836558af6d8b4f5650aa25a3d682c3bfd0d795930a32fb2101b74b2",
+        "environment.json": "428df4218c3883a3be01b93eb8ad3e99dacaf8ef36a59550abfbf90be13eb51e",
+        ".python-version": "57de572f10b591d6dcd9e25db9f59db260aa11f7afa3d6a4ddec4f00bb5f8838",
+        ".gitignore": "1938f6949d2f3097c2d9986ef9885ef6d29428b5d858194f8024262837f32acd",
+        ".env.example": "b02b4fbb29bf2b279e4ffd0376c1052d956fd939b9879856198ac9af482537a0",
+        "README.md": "8c00fe841e2bd22f06e134b5d90fdf13ad9a1f5e85929fe8896936aad1d65513"
+    }
+}
