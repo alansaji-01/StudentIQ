@@ -1,0 +1,75 @@
+{
+    "project": "StudentIQ",
+    "title": "Student Performance Prediction System",
+    "application_version": "1.0.0",
+    "model_version": "v1",
+    "generated_at": "2026-12-16T12:13:03.848403+00:00",
+    "dataset": {
+        "source": "UCI Student Performance Mathematics",
+        "total_records": 395,
+        "training_records": 316,
+        "testing_records": 79,
+        "target": "G3",
+        "grade_range": [
+            0,
+            20
+        ],
+        "pass_threshold": 10,
+        "random_state": 42
+    },
+    "prediction_modes": [
+        "Early Prediction",
+        "Later Prediction"
+    ],
+    "technology_stack": {
+        "language": "Python",
+        "machine_learning": "Scikit-learn",
+        "database": "MongoDB Atlas",
+        "frontend": "Streamlit",
+        "development": "Google Colab",
+        "version_control": "GitHub",
+        "hosting": "Streamlit Community Cloud"
+    },
+    "deployment": {
+        "repository": "https://github.com/alansaji-01/StudentIQ",
+        "git_commit": "ce9e5f0ca074b22cf2a6b833204e6e71de3a723e",
+        "live_url": "https://studentiq-al.streamlit.app",
+        "health_verified": true,
+        "manual_tests_passed": 16,
+        "manual_tests_total": 16,
+        "manual_test_results": {
+            "Public access in incognito mode": "PASS",
+            "Five-page navigation": "PASS",
+            "Early prediction": "PASS",
+            "Later prediction": "PASS",
+            "Academic risk classification": "PASS",
+            "Default history consent disabled": "PASS",
+            "No storage without consent": "PASS",
+            "Storage with consent": "PASS",
+            "MongoDB connection": "PASS",
+            "Browser session isolation": "PASS",
+            "CSV export": "PASS",
+            "History deletion": "PASS",
+            "Model Dashboard": "PASS",
+            "About page": "PASS",
+            "Mobile responsiveness": "PASS",
+            "No exposed secrets or unhandled errors": "PASS"
+        },
+        "status": "deployed_and_user_verified"
+    },
+    "privacy": {
+        "history_storage": "Optional",
+        "raw_student_inputs_stored": false,
+        "history_retention_days": 30,
+        "session_isolation": true,
+        "production_database_access": "Restricted"
+    },
+    "limitations": [
+        "Dataset represents Portuguese secondary school students.",
+        "Model has not been independently validated on Indian students.",
+        "Predictions are estimates, not guaranteed academic outcomes.",
+        "Application does not implement authenticated student accounts.",
+        "Free hosting may sleep during inactivity.",
+        "Streamlit outbound IP addresses may change."
+    ]
+}
